@@ -1,467 +1,77 @@
-@import url('https://fonts.googleapis.com/css2?family=Helvetica+Neue:wght@400;500&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined');
-
-:root {
-  --primary-color: #000;
-  --hover-color: #666;
-  --background-color: #fff;
+html {
+    scroll-padding-top: 4.5rem;
 }
 
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        scroll-behavior: smooth;
+    }
 }
 
 body {
-  font-family: 'Helvetica Neue', sans-serif;
-  background-color: var(--background-color);
-  overflow-x: hidden;
+    font-family: "Helvetica Neue", Arial, sans-serif;
 }
 
 .navbar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  /*padding: 1rem 2rem;*/
-  background-color: var(--background-color);
-  border-bottom: 1px solid #e5e5e5;
-  position: sticky;
-  top: 0;
+    background-color: rgba(255, 255, 255, 0.96);
+    border-bottom: 1px solid #e5e5e5;
 }
 
-.navbar__logo span {
-  font-weight: 500;
-  font-size: 1.5rem;
-  letter-spacing: 0.5px;
-  color: var(--primary-color);
-}
-
-.navbar__links {
-  display: flex;
-  list-style: none;
-  gap: 1.4rem;
-}
-
-.navbar__links a {
-  text-decoration: none;
-  color: var(--primary-color);
-  font-size: 1.1rem;
-  position: relative;
-  transition: color 0.3s ease;
-}
-
-.navbar__links a::after {
-  content: '';
-  display: block;
-  width: 0;
-  height: 1px;
-  background: var(--primary-color);
-  transition: width 0.3s;
-  position: absolute;
-  bottom: -2px;
-  left: 0;
-}
-
-.navbar__links a:hover {
-  color: var(--hover-color);
-}
-
-.navbar__links a:hover::after {
-  width: 100%;
-}
-
-.navbar__actions {
-  display: flex;
-  gap: 1.5rem;
-}
-
-.navbar__actions a {
-  color: var(--primary-color);
-  text-decoration: none;
-  font-size: 1.1rem;
-  transition: color 0.3s ease;
-}
-
-.navbar__actions a:hover {
-  color: var(--hover-color);
-}
-
-/* Estilos base para los enlaces Iniciar Sesion y Registro */
-.to_action {
-  position: relative;
-  text-decoration: none;
-  color: #333;
-  font-size: 1.1rem;
-  padding-bottom: 5px;
-  transition: color 0.3s ease;
-}
-
-/* El pseudoelemento que será la línea */
-.to_action::after {
-  content: '';
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  /* La línea inicia desde el borde izquierdo */
-  width: 0;
-  /* Por defecto, la línea no tiene ancho */
-  height: 1px;
-  background-color: #007bff;
-  transition: width 0.3s ease;
-  /* Transición solo para el ancho */
-}
-
-/* Efecto hover -- Registrate, Iniciar Sesion */
-.to_action:hover::after {
-  width: 100%;
-  /* Al hacer hover, la línea se expande al 100% */
-}
-
-#efecto_navbar {
-  /* Establece un color de fondo base semitransparente */
-  background-color: rgba(255, 255, 255, 0.6);
-  backdrop-filter: blur(5px);
-  /* Asegura que el texto y los enlaces tengan un contraste adecuado */
-  color: #000;
-}
-
-.bg-body-tertiary {
-  background-color: rgba(255, 255, 255, 0.6) !important;
-}
-
-.navbar {
-  backdrop-filter: blur(20px);
-}
-
-/* Hero section */
-
-/* Hero image */
-
-
-#id-img {
-  position: absolute;
-  bottom: -20px;
-  left: revert-lawyer;
-  z-index: 2;
-  width: 600px;
-}
-
-/* ------Hero Section ------*/
 .hero-section {
-    background: linear-gradient(to bottom, #a2c5de, #003b6f);
-    color: white;
-    min-height: 100vh;
-    position: relative;
-    overflow: hidden;
+    background: linear-gradient(160deg, #195d8f, #003b6f);
+    color: #fff;
 }
 
 .hero-section h1 {
-    font-size: 8rem; 
-    font-weight: bold;
-    text-align: center;
-    width: 100%;
-    margin-top: 30px;
-    margin-bottom: 40px;
-    z-index: 3; 
-    position: relative;
-    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.25);
+    font-size: clamp(2.25rem, 5vw, 4.25rem);
+    font-weight: 700;
+    margin-bottom: 1rem;
 }
 
-.hero-section p {
-    font-size: 2rem;
-}
-
-.fragen{
-  font-size: rem;
-  font-weight: bold;
-}
-.hero-section ul li {
-    margin-bottom: 5px;
-    font-size: 25px;
-}
-
-/* Estilos de la imagen */
 .hero-img {
-    position: absolute;
-    bottom: 0;
-    right: 0;
-    max-width: 70%;
-    height: auto;
-    border-radius: 10px;
+    display: block;
+    margin-inline: auto;
+    max-height: 28rem;
+    object-fit: contain;
 }
 
-.btn-light {
-    font-weight: bold;
-    width: 20%;       /* ancho fijo */
-    margin: 0 auto;   /* centrado horizontal */
-    text-align: center;
-    
-    /* Estilo base bonito */
-    padding: 10px 20px;
-    border-radius: 12px;
-    border: 2px solid #f0f0f0;
-    background-color: #fff;
-    color: #333;
-    
-    /* Transición para suavizar efectos */
-    transition: all 0.3s ease;
-    cursor: pointer;
-}
-
-/* Efecto al pasar el mouse */
-.btn-light:hover {
-    background-color: #ffe6f0;  /* cambio de color suave */
-    transform: translateY(-3px) scale(1.05); /* efecto “flotante” y agrandado */
-    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2); /* sombra ligera */
-}
-
-/* Efecto al hacer click */
-.btn-light:active {
-    transform: translateY(0) scale(0.98); /* efecto de presionado */
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-}
-
-.btn-light::after {
-    content: '';
-    position: absolute;
-    width: 100%;
+.service {
+    display: block;
     height: 100%;
-    top: 0;
-    left: -100%;
-    background: linear-gradient(120deg, rgba(255,255,255,0.3), rgba(255,255,255,0));
-    transition: all 0.5s;
-    border-radius: 12px;
+    padding: 1rem;
+    border: 1px solid #dee2e6;
+    border-radius: 0.5rem;
 }
 
-.btn-light:hover::after {
-    left: 100%;
-}
-
-/* Para pantallas medianas (tablets, <992px) */
-@media (max-width: 992px) {
-    .hero-section h1 {
-        font-size: 5rem;  /* texto más pequeño */
-    }
-
-    .hero-section p {
-        font-size: 1.5rem;
-    }
-
-    .hero-section ul li {
-        font-size: 20px;
-    }
-
-    .hero-img {
-        max-width: 50%;
-    }
-
-    .btn-light {
-        width: 30%;  /* un poco más ancho relativo */
-        padding: 8px 16px;
-    }
-}
-
-/* Para pantallas pequeñas (móviles, <768px) */
-@media (max-width: 768px) {
-    .hero-section h1 {
-        font-size: 3.5rem;
-    }
-
-    .hero-section p {
-        font-size: 1.2rem;
-        text-align: center; /* aseguramos centrado */
-    }
-
-    .hero-section ul li {
-        font-size: 18px;
-    }
-
-    .hero-img {
-        max-width: 70%; /* imagen más responsiva */
-        right: 50%;
-        transform: translateX(50%);
-    }
-
-    .btn-light {
-        width: 50%; /* ocupa más espacio en móvil */
-        padding: 10px 20px;
-    }
-}
-
-/* Para pantallas muy pequeñas (<480px) */
-@media (max-width: 480px) {
-    .hero-section h1 {
-        font-size: 2.5rem;
-    }
-
-    .hero-section p {
-        font-size: 1rem;
-    }
-
-    .hero-section ul li {
-        font-size: 16px;
-    }
-
-    .btn-light {
-        width: 70%;
-        padding: 10px 15px;
-    }
-}
-
-/* -------------MEDIA QUERY HERO SECTION-------------*/
-
-/* Seminuevos */
-.seminuevos-section {
-  background-color: #f8f9fa;
-}
-
-.seminuevos-section h2 {
-  font-size: 3rem;
-  margin-bottom: 10px;
-}
-
-.seminuevos-section p.lead {
-  font-size: 2rem;
-}
-
-.seminuevos-section .card {
-  border: 1px solid #ddd;
-  transition: transform 0.3s;
-}
-
-.seminuevos-section .card:hover {
-  transform: scale(1.02);
-}
-
-.card-img-top {
-  max-width: 150%;
-  height: auto;
-  border-radius: 10px;
-}
-
-
-/* -------------Equipos Nuevos------------- */
-.divEquiposNuevos {
-  background-color: #01446f;
-}
-
-.tituloEquiposNuevos {
-  font-size: 6rem;
-}
-
-.nuevos-section p.lead {
-  font-size: 5rem;
-}
-
-
-/* Stock */
-.stock-section {
-  background-color: #ffffff;
-}
-
-.stock-section h2 {
-  font-size: 2rem;
-}
-
-.stock-section .card {
-  transition: transform 0.3s, box-shadow 0.3s;
-}
-
-.stock-section .card:hover {
-  transform: scale(1.03);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
-}
-
-.stock-section .card img {
-  border-top-left-radius: 0.5rem;
-  border-top-right-radius: 0.5rem;
-  height: 250px;
-  object-fit: cover;
-}
-
-.stock-section .btn {
-  margin-top: 10px;
-}
-
-/* Ubicaciones */
 .ubicaciones-section {
-  background-color: #f8f9fa;
-}
-
-.ubicaciones-section h2 {
-  font-size: 2rem;
-}
-
-.ubicaciones-section .card {
-  border: none;
-  transition: transform 0.3s, box-shadow 0.3s;
-}
-
-.ubicaciones-section .card:hover {
-  transform: scale(1.02);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    background-color: #f8f9fa;
 }
 
 .ubicaciones-section .card-img-top {
-  object-fit: cover;
-  height: 200px;
-  width: 100%;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
 }
 
-.ubicaciones-section .card-body {
-  padding: 20px;
+.site-footer {
+    background-color: #004f7a;
+    color: #fff;
 }
 
-.ubicaciones-section .btn {
-  margin-top: 10px;
+.site-footer a {
+    color: inherit;
+    overflow-wrap: anywhere;
 }
 
-/* Footer */
-
-#footer {
-  background-color: #004f7a;
+.site-footer summary {
+    cursor: pointer;
+    width: fit-content;
 }
 
-.social-media {
-  width: 50px;
-  height: 50px;
-  border-radius: 50%;
-  background-color: #004f7a;
-  opacity: 0.8;
+.legal-content {
+    max-width: 50rem;
 }
 
-#facebook {
-  background-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Logo_de_Facebook.png/250px-Logo_de_Facebook.png");
-  background-size: cover;
-  background-position: center center;
-  background-repeat: no-repeat;
+.legal-content h3 {
+    font-size: 1.125rem;
 }
-
-#instagram {
-  background-image: url("https://upload.wikimedia.org/wikipedia/commons/9/95/Instagram_logo_2022.svg");
-  background-size: cover;
-  background-position: center center;
-  background-repeat: no-repeat;
-}
-
-#youtube {
-  background-image: url("https://upload.wikimedia.org/wikipedia/commons/e/ef/Youtube_logo.png");
-  background-size: cover;
-  background-position: center center;
-  background-repeat: no-repeat;
-}
-
-#x {
-  background-image: url("https://cdn.cms-twdigitalassets.com/content/dam/legal-twitter/sharing-card.png.twimg.768.png");
-  background-size: cover;
-  background-position: center center;
-  background-repeat: no-repeat;
-}
-
-/* Optional: Responsive 
-@media (max-width: 768px) {
-    .navbar__links {
-        display: none;
-    }
-}*/

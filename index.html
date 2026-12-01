@@ -4,247 +4,279 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Reparación de celulares, tabletas y computadoras en Puebla y Cholula. Solicita tu cotización por WhatsApp.">
+    <title>Reparación de celulares y computadoras en Puebla - Repairman</title>
+    <link rel="icon" href="src/img/favicon.ico">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="src/css/index.css">
-    <link rel="stylesheet" href="src/css/footer.css">
-    <title>Repairman</title>
-    <link rel="icon" href="/src/img/favicon.ico">
 </head>
 
 <body>
-    <nav id="#efecto_navbar" class="navbar fixed-top navbar-expand-xl bg-body-tertiary"
-        aria-label="Menú de navegación principal">
+    <nav class="navbar sticky-top navbar-expand-md" aria-label="Menú principal">
         <div class="container">
-            <a class="navbar-brand" href="index.html">
-                <img src="src/img/logo-repairman.png" width="75" height="45"
-                    alt="Logo Repairman, ir a página de inicio">
+            <a class="navbar-brand" href="#inicio">
+                <img src="src/img/logo-repairman.png" width="75" height="45" alt="Repairman, inicio">
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                data-bs-target="#menu-principal" aria-controls="menu-principal" aria-expanded="false"
                 aria-label="Alternar navegación">
                 <span class="navbar-toggler-icon"></span>
             </button>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 navbar__links">
-                    <li class="nav-item">
-                        <a class="nav-link" href="src/pages/products.html">Vender</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="src/pages/compra.html">Comprar</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="src/pages/agendar-reparacion.html">Reparar</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="src/pages/contact.html">Contacto</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="src/pages/about.html">Conócenos</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="src/pages/shopping-cart.html">
-                            Mi carrito <span class="material-symbols-outlined align-middle"
-                                aria-hidden="true">shopping_bag</span>
-                        </a>
-                    </li>
+            <div class="collapse navbar-collapse" id="menu-principal">
+                <ul class="navbar-nav mx-auto mb-3 mb-md-0">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#ubicaciones">Ubicaciones</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
                 </ul>
-                <div class="d-flex align-items-center navbar__actions">
-                    <a href="src/pages/register-page.html" class="nav-link to_action me-auto me-xl-2">Regístrate</a>
-                    <a class="nav-link to_action" href="src/pages/login-page.html">LogIn</a>
-                </div>
+                <a class="btn btn-outline-primary mb-3 mb-md-0" href="https://wa.me/522213601451?text=Hola%2C%20quiero%20cotizar%20una%20reparaci%C3%B3n.">WhatsApp</a>
             </div>
         </div>
     </nav>
 
-    <!-- -------Hero secion------ -->
-    <section class="hero-section" id="id-section">
-        
-        <div class="container heroSectionDiv d-flex flex-column" id="text-div">
-            <h1>Repara tu equipo</h1>
-            <div class="row w-100">
-                <div class="col-lg-12 text-white text-center text-lg-start">
-                    
-                    <p class="fragen">¿Pantalla rota? ¿Batería que no rinde? ¿Tu celular no enciende?</p>
-                    <p class="respuesta">En Repairman, nos encargamos de devolverle la vida a tu dispositivo.</p>
-                    <ul class="list-unstyled">
-                        <li>Cambio de pantalla.</li>
-                        <li>Cambio de batería.</li>
-                        <li>Reparación de altavoz.</li>
-                        <li>90 días de garantía.</li>
-                    </ul>
-                    <a href="src/pages/agendar-reparacion.html" class="btn btn-light mt-3 mb-4">📅 Agenda aquí</a>
+    <main>
+        <section id="inicio" class="hero-section py-5">
+            <div class="container">
+                <div class="row g-4 align-items-center">
+                    <div class="col-md-7">
+                        <h1>Reparación de celulares, tabletas y computadoras</h1>
+                        <p class="lead">¿Pantalla rota? ¿La batería ya no dura? Cuéntanos qué le pasa a tu equipo.</p>
+                        <a class="btn btn-light btn-lg" href="https://wa.me/522213601451?text=Hola%2C%20quiero%20cotizar%20una%20reparaci%C3%B3n.">Solicitar cotización</a>
+                    </div>
+                    <div class="col-md-5">
+                        <img src="src/img/image.png" class="img-fluid hero-img" width="1804" height="1476" alt="Celular">
+                    </div>
                 </div>
             </div>
-        </div>
-        <img src="src/img/image.png" alt="Smartphone" class="hero-img" id="id-img"/>
-    </section>
+        </section>
 
-    <!-- Equipos Seminuevos -->
-    <section class="seminuevos-section py-5">
+        <section id="servicios" class="container py-5">
+            <h2 class="fw-bold mb-4">Nuestros servicios</h2>
+            <ul class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3 list-unstyled mb-0">
+                <li class="col"><span class="service">Cambio de pantalla</span></li>
+                <li class="col"><span class="service">Cambio de batería</span></li>
+                <li class="col"><span class="service">Reemplazo de tapa trasera</span></li>
+                <li class="col"><span class="service">Reparación de software</span></li>
+                <li class="col"><span class="service">Mantenimiento preventivo y correctivo</span></li>
+                <li class="col"><span class="service">Reparación de componentes y placa madre</span></li>
+            </ul>
+        </section>
+
+        <section class="ubicaciones-section py-5" id="ubicaciones">
+            <div class="container">
+                <h2 class="text-center fw-bold mb-5">Nuestras ubicaciones</h2>
+                <div class="row">
+                    <div class="col-md-6 mb-4">
+                        <div class="card shadow-sm h-100">
+                            <img src="src/img/caminoreal.png" class="card-img-top" width="408" height="306"
+                                alt="Sucursal Camino Real" loading="lazy">
+                            <div class="card-body">
+                                <h3 class="card-title fw-bold h5">Camino Real</h3>
+                                <p class="card-text mb-1">📍 Antiguo Camino Real a Cholula 4217-Local 106, Sta Cruz
+                                    Buenavista, 72150 San Andrés Cholula, Pue.</p>
+                                <a href="https://maps.app.goo.gl/t2uxUgntFzXGsVR38" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-primary btn-sm">Cómo llegar</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 mb-4">
+                        <div class="card shadow-sm h-100">
+                            <img src="src/img/teziutlan.png" class="card-img-top" width="426" height="240"
+                                alt="Sucursal La Paz" loading="lazy">
+                            <div class="card-body">
+                                <h3 class="card-title fw-bold h5">La Paz</h3>
+                                <p class="card-text mb-1">📍 Av. Teziutlán Nte. 2-Int. 104, La Paz, 72160 Heroica Puebla de
+                                    Zaragoza, Pue.</p>
+                                <a href="https://maps.app.goo.gl/cKiij5Rf82K1rCmAA" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-primary btn-sm">Cómo llegar</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="container py-5">
+            <h2 class="fw-bold">Contacto</h2>
+            <p>Cuéntanos qué equipo necesitas reparar y qué falla presenta.</p>
+            <div class="d-flex flex-wrap gap-2">
+                <a class="btn btn-primary" href="https://wa.me/522213601451?text=Hola%2C%20quiero%20cotizar%20una%20reparaci%C3%B3n.">Contáctanos por WhatsApp</a>
+                <a class="btn btn-outline-primary" href="tel:+522213601451">Llamar al 221 360 1451</a>
+            </div>
+            <p class="mt-3 mb-0"><a href="mailto:contacto.repairman@gmail.com">contacto.repairman@gmail.com</a></p>
+        </section>
+    </main>
+
+    <footer class="site-footer py-5">
         <div class="container">
-            <div class="row align-items-center">
-                <div class="col-md-3 text-center mb-4 mb-md-0">
-                    <div class="card p-1 shadow-sm">
-                        <img src="src/img/iphone16.png" class="card-img-top" alt="iPhone 16 Seminuevo">
-                        <div class="card-body">
-                            <h6 class="card-title mb-1">iPhone 16 - seminuevo</h6>
-                            <p class="card-text fw-bold mb-1">$18,000</p>
-                            <p class="card-text text-muted">256 GB</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-8">
-                    <h2 class="fw-bold">Equipos seminuevos en venta</h2>
-                    <p class="lead mb-0">
-                        Que no te estafen, compra seguro.<br>
-                        <strong>90 días de garantía</strong>
+            <h2 class="h4 mb-3">Repairman</h2>
+            <details id="politica-de-privacidad" class="mb-3">
+                <summary>Aviso de privacidad</summary>
+                <div class="legal-content pt-3">
+                    <p>
+                      En Repairman, nos comprometemos a proteger su privacidad y a manejar sus datos personales con responsabilidad
+                      y transparencia. Esta política explica qué datos recopilamos, cómo los usamos, y sus derechos respecto a esta
+                      información.
                     </p>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Equipos Nuevos 
-    <section class="nuevos-section py-5">
-        <div class="container text-center text-white">
-            <div class="row">
-                <div class="col-md-12">
-                    <h2 class="fw-bold">Equipos Nuevos</h2>
-                    <p class="lead mb-4">
-                        Equipos completamente nuevos, sellados y listos para que te los lleves.
+                    <h3>Datos que recopilamos</h3>
+                    <p>Podemos recopilar información personal que usted nos proporciona directamente, como:</p>
+                    <ul>
+                      <li>Nombre, dirección, correo electrónico y teléfono.</li>
+                      <li>Información relacionada con reparaciones o servicios solicitados.</li>
+                      <li>Datos de pago y facturación.</li>
+                    </ul>
+
+                    <h3>Uso de sus datos</h3>
+                    <p>La información que recopilamos se utiliza para:</p>
+                    <ul>
+                      <li>Gestionar solicitudes de cotización y reparación.</li>
+                      <li>Contactarlo para atención al cliente y soporte.</li>
+                      <li>Enviarle información relevante, promociones y actualizaciones (previo consentimiento).</li>
+                      <li>Cumplir con obligaciones legales y fiscales.</li>
+                    </ul>
+
+                    <h3>Protección de sus datos</h3>
+                    <p>
+                      Implementamos medidas técnicas y organizativas para proteger sus datos contra acceso no autorizado,
+                      alteración, pérdida o divulgación indebida.
                     </p>
-                    <a href="/src/pages/venta.html" class="btn btn-light mb-4">Comprar</a>
-                    <div class="mt-5">
-                        <img src="src/img/Iphonebackground.png" alt="Modelo 1" class="img-fluid rounded nuevos-img "
-                            style="max-width: 80%;">
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section> -->
-    <section class="divEquiposNuevos">
-        <div class="container text-center text-white">
-            <h2 class="fw-bold tituloEquiposNuevos">Equipos nuevos</h2>
-            <p class="lead mb-4">
-                Completamente nuevos, sellados y listos para que te los lleves.
-            </p>
-            <a href="src/pages/compra.html" class="btn btn-light mb-4">Comprar</a>
-        </div>
-        <div class="imagenEquiposNuevos d-flex justify-content-center">
-            <img src="src/img/Iphonebackground.png" alt="Modelo 1" class="img-fluid rounded nuevos-img"
-                style="max-width: 70%;">
-        </div>
-    </section>
 
-    <!-- Nuestras Ubicaciones -->
-    <section class="ubicaciones-section py-5" id="ubicaciones">
-        <div class="container">
-            <h2 class="text-center fw-bold mb-5">Nuestras ubicaciones</h2>
-            <div class="row">
-                <!-- Sucursal 1 -->
-                <div class="col-md-6 mb-4">
-                    <div class="card shadow-sm h-100">
-                        <img src="src/img/caminoreal.png" class="card-img-top" alt="Sucursal Centro">
-                        <div class="card-body">
-                            <h5 class="card-title fw-bold">Camino real</h5>
-                            <p class="card-text mb-1">📍 Antiguo Camino Real a Cholula 4217-Local 106, Sta Cruz
-                                Buenavista, 72150 San Andrés Cholula, Pue.</p>
-                            <p class="card-text mb-2">⭐ 5.0 (148 reseñas)</p>
-                            <a href="https://maps.app.goo.gl/t2uxUgntFzXGsVR38" target="_blank"
-                                rel="noopener noreferrer" class="btn btn-primary btn-sm">Ver en mapa</a>
-                        </div>
-                    </div>
-                </div>
+                    <h3>Compartir datos con terceros</h3>
+                    <p>
+                      No vendemos ni alquilamos sus datos personales. Podemos compartir información con proveedores que prestan
+                      servicios para nuestra empresa (por ejemplo, servicios de pago) siempre bajo estrictos acuerdos de
+                      confidencialidad.
+                    </p>
 
-                <!-- Sucursal 2 -->
-                <div class="col-md-6 mb-4">
-                    <div class="card shadow-sm h-100">
-                        <img src="src/img/teziutlan.png" class="card-img-top" alt="Sucursal Norte">
-                        <div class="card-body">
-                            <h5 class="card-title fw-bold">Repairman, Reparación de celulares</h5>
-                            <p class="card-text mb-1">📍 Av. Teziutlán Nte. 2-Int. 104, La Paz, 72160 Heroica Puebla de
-                                Zaragoza, Pue.</p>
-                            <p class="card-text mb-2">⭐ 4.9 (309 reseñas)</p>
-                            <a href="https://maps.app.goo.gl/cKiij5Rf82K1rCmAA" target="_blank"
-                                rel="noopener noreferrer" class="btn btn-primary btn-sm">Ver en mapa</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+                    <h3>Derechos de los usuarios</h3>
+                    <p>
+                      Usted tiene derecho a acceder, rectificar, limitar u oponerse al tratamiento de sus datos, así como a
+                      solicitar la portabilidad o eliminación de los mismos. Para ejercer estos derechos puede contactarnos en
+                      <a href="mailto:contacto.repairman@gmail.com">contacto.repairman@gmail.com</a>.
+                    </p>
 
-    <footer id="footer">
-        <div class="container-footer">
-            <div class="row-footer">
-                <!-- Información legal -->
-                <div class="col legal-column">
-                    <h2 class="footer-title">Información legal</h2>
-                    <ul class="footer-list">
-                        <li class="footer-list-item"><a href="src/pages/informacion-legal/politica-de-privacidad.html"
-                                aria-label="Política de privacidad" class="footer-link">Política de privacidad</a></li>
-                        <li class="footer-list-item"><a href="src/pages/informacion-legal/aviso-legal.html"
-                                aria-label="Aviso legal" class="footer-link">Aviso legal</a></li>
-                        <li class="footer-list-item"><a href="src/pages/informacion-legal/politica-de-cookies.html"
-                                aria-label="Política de cookies" class="footer-link">Política de cookies</a></li>
-                        <li class="footer-list-item"><a href="src/pages/informacion-legal/garantia.html"
-                                aria-label="Garantía" class="footer-link">Garantía</a></li>
+                    <h3>Modificaciones a esta política</h3>
+                    <p>
+                      Podemos actualizar esta política periódicamente. Le notificaremos sobre cambios importantes a través de
+                      nuestra web o por otros medios adecuados.
+                    </p>
+
+                    <h3>Contacto</h3>
+                    <p>Para más información o consultas respecto a privacidad y protección de datos, contáctenos en:</p>
+                    <ul>
+                      <li>Email: <a href="mailto:contacto.repairman@gmail.com">contacto.repairman@gmail.com</a></li>
+                      <li>Teléfono: <a href="tel:+522213601451">+52 221 360 1451</a></li>
                     </ul>
                 </div>
+            </details>
+            <details id="aviso-legal" class="mb-3">
+                <summary>Aviso legal</summary>
+                <div class="legal-content pt-3">
+                    <p>El presente sitio web es operado por Repairman, con domicilio en Puebla, México, reconocido proveedor
+                        de
+                        servicios de reparación de dispositivos.</p>
 
-                <!-- Preguntas frecuentes -->
-                <div class="col faq-column">
-                    <h2 class="footer-title">Preguntas frecuentes</h2>
-                    <ul class="footer-list">
-                        <li class="footer-list-item"><a href="src/pages/preguntas-frecuentes.html#tipos-de-reparaciones"
-                                aria-label="¿Qué tipos de reparaciones ofrecen?" class="footer-link">¿Qué tipos de
-                                reparaciones ofrecen?</a></li>
-                        <li class="footer-list-item"><a href="src/pages/preguntas-frecuentes.html#tiempo-de-reparacion"
-                                aria-label="¿Cuánto tiempo tarda una reparación?" class="footer-link">¿Cuánto tiempo
-                                tarda
-                                una reparación?</a></li>
-                        <li class="footer-list-item"><a href="src/pages/preguntas-frecuentes.html#incluye-garantia"
-                                aria-label="¿Qué incluye la garantía?" class="footer-link">¿Qué incluye la garantía?</a>
+                    <h3>Propiedad intelectual</h3>
+                    <p>Todos los contenidos incluidos en esta web, incluyendo textos, imágenes, logotipos, diseños, gráficos
+                        y
+                        software, son propiedad de Repairman o cuentan con licencia para su uso. Queda prohibida la
+                        reproducción
+                        total o parcial sin autorización previa por escrito.</p>
+
+                    <h3>Limitación de responsabilidad</h3>
+                    <p>Repairman no se responsabiliza por daños o perjuicios que puedan derivarse del uso inadecuado o falta
+                        de
+                        disponibilidad del sitio web. Tampoco garantiza la ausencia de errores en la información
+                        proporcionada.
+                    </p>
+
+                    <h3>Enlaces a terceros</h3>
+                    <p>Este sitio puede contener enlaces a webs externas. No somos responsables del contenido o políticas de
+                        privacidad de terceros.</p>
+
+                    <h3>Legislación aplicable</h3>
+                    <p>Estos términos se rigen por las leyes mexicanas. Cualquier conflicto será sometido a la jurisdicción
+                        de
+                        los tribunales competentes en Puebla.</p>
+
+                    <h3>Contacto</h3>
+                    <p>Para consultas legales, puede contactarnos en:</p>
+                    <ul>
+                        <li>Email: <a href="mailto:contacto.repairman@gmail.com">contacto.repairman@gmail.com</a></li>
+                        <li>Teléfono: <a href="tel:+522213601451">+52 221 360 1451</a></li>
+                    </ul>
+                </div>
+            </details>
+            <details id="garantia" class="mb-3">
+                <summary>Garantía de reparación</summary>
+                <div class="legal-content pt-3">
+                    <h3>Condiciones Generales</h3>
+                    <p>En Repairman ofrecemos garantía en las reparaciones realizadas para asegurar la satisfacción y
+                        confianza
+                        de nuestros clientes.</p>
+                    <ul>
+                        <li>La garantía cubre únicamente las reparaciones realizadas por Repairman en el equipo original
+                            presentado.</li>
+                        <li>No cubre daños causados por:
+                            <ul>
+                                <li>Caídas, golpes o accidentes posteriores a la reparación.</li>
+                                <li>Exposición a humedad o líquidos.</li>
+                                <li>Mal uso o manejo inadecuado del equipo.</li>
+                                <li>Modificaciones externas o intentos de reparación por terceros.</li>
+                                <li>Daños por alto voltaje o problemas eléctricos externos.</li>
+                            </ul>
                         </li>
-                        <li class="footer-list-item"><a href="src/pages/preguntas-frecuentes.html#vender-celular"
-                                aria-label="¿Cómo puedo vender mi celular usado?" class="footer-link">¿Cómo puedo vender
-                                mi
-                                celular usado?</a></li>
+                        <li>Quedan excluidos los componentes consumibles o con daños previos irreparables (por ejemplo,
+                            pantallas táctiles o displays dañados posteriormente).</li>
+                        <li>No cubre daños relacionados con software, virus o desconfiguración del software.</li>
+                        <li>No nos responsabilizamos por la pérdida de información o datos almacenados en el equipo.</li>
+                    </ul>
+
+                    <h3>Plazo de la garantía</h3>
+                    <p>La garantía tiene una vigencia de 30 días naturales a partir de la fecha de entrega del equipo
+                        reparado.
+                    </p>
+
+                    <h3>Procedimiento para hacer válida la garantía</h3>
+                    <ul>
+                        <li>Presentar el comprobante o nota de servicio emitida por Repairman.</li>
+                        <li>Entregar el equipo en las mismas condiciones tras la reparación.</li>
+                        <li>Repairman evaluará si el problema está relacionado con la reparación realizada.</li>
+                        <li>Si procede, se realizará la reparación sin costo adicional durante el periodo de garantía.</li>
+                        <li>En caso contrario, se informará sobre costos adicionales para nuevas reparaciones.</li>
+                    </ul>
+
+                    <h3>Contacto y soporte</h3>
+                    <p>Para consultas o reclamaciones, puede contactarnos a través de:</p>
+                    <ul>
+                        <li>Teléfono: <a href="tel:+522213601451">+52 221 360 1451</a></li>
+                        <li>Email: <a href="mailto:contacto.repairman@gmail.com">contacto.repairman@gmail.com</a></li>
+                        <li>Facebook: <a href="https://www.facebook.com/repairmanpuebla/" target="_blank"
+                                rel="noopener noreferrer">Repairman Puebla</a></li>
                     </ul>
                 </div>
-
-                <!-- Redes sociales -->
-                <div class="col social-column">
-                    <nav class="social-media-links" role="navigation" aria-label="Redes sociales">
-                        <a href="https://www.facebook.com/repairmanpuebla/" target="_blank" rel="noopener noreferrer"
-                            aria-label="Facebook" class="social-media-icon">
-                            <img src="src/img/facebook-logo.svg" alt="Facebook" />
-                        </a>
-                        <a href="https://www.instagram.com/repairmanpuebla/" target="_blank" rel="noopener noreferrer"
-                            aria-label="Instagram" class="social-media-icon">
-                            <img src="src/img/instagram-logo.svg" alt="Instagram" />
-                        </a>
-                        <a href="https://api.whatsapp.com/send?phone=522213601451" target="_blank"
-                            rel="noopener noreferrer" aria-label="WhatsApp" class="social-media-icon">
-                            <img src="src/img/whatsapp-logo.svg" alt="WhatsApp" />
-                        </a>
-                        <a href="mailto:contacto.repairman@gmail.com" aria-label="Email" class="social-media-icon">
-                            <img src="src/img/gmail-logo.svg" alt="Email" />
-                        </a>
-                    </nav>
-                    <p class="copyright">© 2025 — Repairman</p>
-                </div>
-            </div>
+            </details>
+            <nav class="d-flex flex-wrap gap-3 mt-4" aria-label="Redes sociales">
+                <a href="https://www.facebook.com/repairmanpuebla/">Facebook</a>
+                <a href="https://www.instagram.com/repairmanpuebla/">Instagram</a>
+            </nav>
+            <p class="mt-3 mb-0">© Repairman. Todos los derechos reservados.</p>
         </div>
     </footer>
 
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
-        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
-        crossorigin="anonymous"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.min.js"
-        integrity="sha384-7qAoOXltbVP82dhxHAUje59V5r2YsVfBafyUDxEdApLPmcdhBPg1DKg1ERo0BZlK"
+        integrity="sha384-7qAoOXltbVP82dhxHAUje59V5r2YsVfBafyUDxEdApLPmcdhBPg1ERo0BZlK"
         crossorigin="anonymous"></script>
-    <script src="src/js/index.js"></script>
+    <script>
+        const menu = document.getElementById('menu-principal');
+        menu.addEventListener('click', (event) => {
+            if (event.target.closest('a[href^="#"]') && menu.classList.contains('show')) {
+                bootstrap.Collapse.getOrCreateInstance(menu, { toggle: false }).hide();
+            }
+        });
+    </script>
 </body>
 
 </html>
